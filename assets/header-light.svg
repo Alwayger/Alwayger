@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Zhiyan Li — LLM Reasoning, Agents, Backend Engineering</title>
+  <desc id="desc">Profile banner with name, affiliation, and a knowledge-graph motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eef6ff"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0969da"/>
+      <stop offset="1" stop-color="#54aeff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0969da" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0969da" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="23.5" fill="none" stroke="#d8dee4"/>
+
+  <rect x="64" y="72" width="5" height="170" rx="2.5" fill="url(#bar)"/>
+
+  <text x="96" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="3.4" fill="#57606a">SOFTWARE ENGINEERING @ SCUT</text>
+  <text x="94" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-1" fill="#1f2328">Zhiyan Li</text>
+  <text x="96" y="208" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#57606a">LLM Reasoning · Agents · Backend Engineering</text>
+  <rect x="96" y="230" width="120" height="3" rx="1.5" fill="url(#bar)"/>
+  <text x="96" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#6e7781">Guangzhou, China · Open to opportunities</text>
+
+  <circle cx="1000" cy="150" r="150" fill="url(#glow)"/>
+  <circle cx="1000" cy="150" r="108" fill="none" stroke="#0969da" stroke-opacity="0.12"/>
+  <g stroke="#0969da" stroke-opacity="0.22" stroke-width="1.4">
+    <line x1="1000" y1="150" x2="880" y2="105"/>
+    <line x1="1000" y1="150" x2="955" y2="62"/>
+    <line x1="1000" y1="150" x2="1050" y2="88"/>
+    <line x1="1000" y1="150" x2="1128" y2="140"/>
+    <line x1="1000" y1="150" x2="1068" y2="212"/>
+    <line x1="1000" y1="150" x2="972" y2="238"/>
+    <line x1="1000" y1="150" x2="900" y2="190"/>
+    <line x1="955" y1="62" x2="1050" y2="88"/>
+    <line x1="1050" y1="88" x2="1128" y2="140"/>
+    <line x1="1068" y1="212" x2="972" y2="238"/>
+    <line x1="880" y1="105" x2="900" y2="190"/>
+  </g>
+  <circle cx="1000" cy="150" r="18" fill="none" stroke="#0969da" stroke-opacity="0.18"/>
+  <circle cx="1000" cy="150" r="9" fill="#0969da"/>
+  <g fill="#0969da">
+    <circle cx="880" cy="105" r="5"/>
+    <circle cx="955" cy="62" r="4"/>
+    <circle cx="1050" cy="88" r="6"/>
+    <circle cx="1128" cy="140" r="5"/>
+    <circle cx="1068" cy="212" r="7"/>
+    <circle cx="972" cy="238" r="4"/>
+    <circle cx="900" cy="190" r="5"/>
+  </g>
+</svg>
