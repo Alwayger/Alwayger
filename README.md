@@ -2,10 +2,6 @@
 
 # Hi, I'm Zhiyan Li 👋
 
-**LLM Reasoning · Agents · Backend Engineering**
-
-大模型推理加速 · 智能体编排 · 后端工程
-
 [![GitHub](https://img.shields.io/badge/GitHub-Alwayger-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Alwayger)
 [![Email](https://img.shields.io/badge/Email-3184688485%40qq.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:3184688485@qq.com)
 
